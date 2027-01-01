@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    RID Tech Pvt. Ltd. (ridtech.in) - Custom Stylesheet
    ========================================================================== */
 
@@ -2136,6 +2136,12 @@ header.header-seven .header-mid-one-wrapper.wrapper-two .header-right .single-co
     align-items: center;
     gap: 8px;
     flex-shrink: 0;
+}
+
+#side-bar2.rid-clean-sidebar .rid-dh-ai-actions > * {
+    position: static !important;
+    float: none !important;
+    width: auto !important;
 }
 
 /* Company & Services Tab */
