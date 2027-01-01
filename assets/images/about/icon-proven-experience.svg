@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none">
+  <defs>
+    <linearGradient id="expBg" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#0F2C31"/>
+    </linearGradient>
+    <linearGradient id="expTeal" x1="34" y1="32" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#1A747B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp Dark Corporate Square (matches original icon-01.svg UI) -->
+  <rect x="0.75" y="0.75" width="58.5" height="58.5" rx="10" fill="url(#expBg)" stroke="#1A747B" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Briefcase Handle -->
+  <path d="M23 21V17.5C23 16.12 24.12 15 25.5 15H33.5C34.88 15 36 16.12 36 17.5V21" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Briefcase Body -->
+  <path d="M35.5 41H16.5C14.84 41 13.5 39.66 13.5 38V24C13.5 22.34 14.84 21 16.5 21H42.5C44.16 21 45.5 22.34 45.5 24V31.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Briefcase Center Flap & Clasp -->
+  <path d="M13.5 28.5C18.3 30.8 23.8 32 29.5 32C31.8 32 34.1 31.8 36.3 31.4" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="27" y="29.5" width="5" height="4.5" rx="1.2" fill="#2DD4BF"/>
+
+  <!-- Verified Proven Experience Checkmark Badge -->
+  <circle cx="42" cy="40" r="8.5" fill="url(#expTeal)" stroke="#132329" stroke-width="2"/>
+  <path d="M38.4 40.1L40.9 42.6L45.8 37.5" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
