@@ -34,8 +34,8 @@
   <!-- Subtle Vertical Gold-to-Teal Accent Divider -->
   <rect x="89.5" y="16" width="2.2" height="60" rx="1.1" fill="url(#vertSep)"/>
 
-  <!-- Executive Brand Wordmark: RID TECH -->
-  <text x="101.5" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="39" font-weight="900" letter-spacing="1.5" fill="#0B1B1E">RID <tspan fill="url(#goldBrand)">TECH</tspan></text>
+  <!-- Executive Brand Wordmark: RRID TECH -->
+  <text x="101.5" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="39" font-weight="900" letter-spacing="1.5" fill="#0B1B1E">RRID <tspan fill="url(#goldBrand)">TECH</tspan></text>
 
   <!-- Modern Tapered Gold & Teal Divider with Center Diamond -->
   <rect x="101.5" y="54" width="222" height="1.8" rx="0.9" fill="url(#ruleGrad)"/>
