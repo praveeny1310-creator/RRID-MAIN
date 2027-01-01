@@ -2094,14 +2094,16 @@ header.header-seven .header-mid-one-wrapper.wrapper-two .header-right .single-co
     background: linear-gradient(135deg, #e8f6f6 0%, #f5fbfb 100%);
     border: 1px solid rgba(26, 116, 123, 0.26);
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
 }
 
 #side-bar2.rid-clean-sidebar .rid-dh-ai-copy {
-    flex: 1 1 260px;
+    flex: 1 1 220px;
     min-width: 0;
+    padding-right: 12px;
 }
 
 #side-bar2.rid-clean-sidebar .rid-dh-ai-badge {
